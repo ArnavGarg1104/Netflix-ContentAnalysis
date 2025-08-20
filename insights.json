@@ -1,0 +1,9 @@
+{
+  "content_type_counts": {
+    "Movie": 14104,
+    "Show": 10708
+  },
+  "date_range_start": "2010-04-01",
+  "date_range_end": "2023-12-31",
+  "note": "Visuals saved to visualizations/, trends reflect 2024 labels."
+}
